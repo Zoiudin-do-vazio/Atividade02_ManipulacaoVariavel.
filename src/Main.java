@@ -2,14 +2,25 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        String nomePessoa = "fulano";
+        int idadePessoa = 20;
+        double salarioMensal = 4500.25;
+        double mesesTrabalhados = 12.0;
+        int produtosComprados = 5;
+        double salarioAnualBruto = mesesTrabalhados * salarioMensal;
+        double salarioAnualLiquido = salarioAnualBruto - 2000.0;
+        double valorMedioGastoEmProdutos = (250 + 100 + 800 + 2000 + 900) / produtosComprados;
+        String nomeESalarioLiquido = "Olá " + nomePessoa + " seu salario desse ano é " + salarioAnualLiquido;
+        System.out.println("nome"+ nomePessoa);
+        System.out.println("idade " + idadePessoa);
+        System.out.println("salario mensal " + salarioMensal);
+        System.out.println("meses que trabalhou " + mesesTrabalhados);
+        System.out.println("quantidade que comprou " + produtosComprados);
+        System.out.println("salario anual bruto " + salarioAnualBruto);
+        System.out.println("salario anual liquido " + salarioAnualLiquido);
+        System.out.println("valor medio dos produtos comprados " + valorMedioGastoEmProdutos);
+        System.out.println("mensagem personalizada " + nomeESalarioLiquido);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+
     }
 }
